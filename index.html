@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="A responsive image gallery created using HTML, CSS and JavaScript."
+    />
+
+    <title>Visual Gallery | Image Collection</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- ================= HEADER ================= -->
+
+    <header class="hero">
+      <nav class="navbar container">
+        <div class="logo">
+          <span class="logo-icon">◈</span>
+          <span>Visual<span>Gallery</span></span>
+        </div>
+
+        <a href="#gallery-section" class="nav-button"> Explore Gallery </a>
+      </nav>
+
+      <div class="hero-content container">
+        <div class="hero-text">
+          <span class="hero-label"> ✦ MY IMAGE COLLECTION </span>
+
+          <h1>
+            Explore the world
+            <span>through images.</span>
+          </h1>
+
+          <p>
+            Discover a curated collection of architecture, nature, technology
+            and travel photography.
+          </p>
+
+          <a href="#gallery-section" class="explore-button">
+            Explore Images
+            <span>→</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- ================= STATS ================= -->
+
+    <section class="stats-section">
+      <div class="container stats">
+        <div class="stat">
+          <strong>20</strong>
+          <span>Images</span>
+        </div>
+
+        <div class="stat">
+          <strong>04</strong>
+          <span>Categories</span>
+        </div>
+
+        <div class="stat">
+          <strong>100%</strong>
+          <span>Responsive</span>
+        </div>
+
+        <div class="stat">
+          <strong>JS</strong>
+          <span>Interactive</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALLERY SECTION ================= -->
+
+    <main id="gallery-section" class="container gallery-section">
+      <div class="section-heading">
+        <div>
+          <span class="section-label"> COLLECTION </span>
+
+          <h2>Browse the gallery</h2>
+
+          <p>Filter, search and explore the collection.</p>
+        </div>
+
+        <div class="image-count">
+          <span id="visibleCount">20</span>
+          Images
+        </div>
+      </div>
+
+      <!-- ================= SEARCH ================= -->
+
+      <div class="gallery-controls">
+        <div class="search-wrapper">
+          <span class="search-icon">⌕</span>
+
+          <input
+            type="text"
+            id="searchInput"
+            placeholder="Search images..."
+            autocomplete="off"
+          />
+
+          <button id="clearSearch" class="clear-search">×</button>
+        </div>
+
+        <!-- ================= FILTERS ================= -->
+
+        <div class="categories">
+          <button class="category-btn active" data-category="all">All</button>
+
+          <button class="category-btn" data-category="architecture">
+            Architecture
+          </button>
+
+          <button class="category-btn" data-category="nature">Nature</button>
+
+          <button class="category-btn" data-category="technology">
+            Technology
+          </button>
+
+          <button class="category-btn" data-category="travel">Travel</button>
+        </div>
+      </div>
+
+      <!-- ================= IMAGE GALLERY ================= -->
+
+      <div id="gallery" class="gallery">
+        <!-- ARCHITECTURE -->
+
+        <article
+          class="gallery-item"
+          data-category="architecture"
+          data-name="bridge"
+        >
+          <div class="image-container">
+            <img
+              src="images/architecture/bridge.jpeg"
+              alt="Bridge architecture"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Bridge</h3>
+              <p>Architecture</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article
+          class="gallery-item"
+          data-category="architecture"
+          data-name="modern"
+        >
+          <div class="image-container">
+            <img
+              src="images/architecture/modern.jpeg"
+              alt="Modern architecture"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Modern</h3>
+              <p>Architecture</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article
+          class="gallery-item"
+          data-category="architecture"
+          data-name="museum"
+        >
+          <div class="image-container">
+            <img
+              src="images/architecture/museum.jpeg"
+              alt="Museum architecture"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Museum</h3>
+              <p>Architecture</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article
+          class="gallery-item"
+          data-category="architecture"
+          data-name="rural"
+        >
+          <div class="image-container">
+            <img
+              src="images/architecture/rural.jpeg"
+              alt="Rural architecture"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Rural</h3>
+              <p>Architecture</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article
+          class="gallery-item"
+          data-category="architecture"
+          data-name="skyscraper"
+        >
+          <div class="image-container">
+            <img
+              src="images/architecture/skyscraper.jpeg"
+              alt="Skyscraper architecture"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Skyscraper</h3>
+              <p>Architecture</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <!-- NATURE -->
+
+        <article class="gallery-item" data-category="nature" data-name="forest">
+          <div class="image-container">
+            <img
+              src="images/nature/forest.jpeg"
+              alt="Forest landscape"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Forest</h3>
+              <p>Nature</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article
+          class="gallery-item"
+          data-category="nature"
+          data-name="mountain"
+        >
+          <div class="image-container">
+            <img
+              src="images/nature/mountain.jpeg"
+              alt="Mountain landscape"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Mountain</h3>
+              <p>Nature</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-item" data-category="nature" data-name="river">
+          <div class="image-container">
+            <img
+              src="images/nature/river.jpeg"
+              alt="River landscape"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>River</h3>
+              <p>Nature</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-item" data-category="nature" data-name="sunset">
+          <div class="image-container">
+            <img
+              src="images/nature/sunset.jpeg"
+              alt="Sunset landscape"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Sunset</h3>
+              <p>Nature</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article
+          class="gallery-item"
+          data-category="nature"
+          data-name="waterfall"
+        >
+          <div class="image-container">
+            <img
+              src="images/nature/waterfall.jpeg"
+              alt="Waterfall landscape"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Waterfall</h3>
+              <p>Nature</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <!-- TECHNOLOGY -->
+
+        <article
+          class="gallery-item"
+          data-category="technology"
+          data-name="coding"
+        >
+          <div class="image-container">
+            <img
+              src="images/technology/coding.jpeg"
+              alt="Coding workspace"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Coding</h3>
+              <p>Technology</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article
+          class="gallery-item"
+          data-category="technology"
+          data-name="computer"
+        >
+          <div class="image-container">
+            <img
+              src="images/technology/computer.jpeg"
+              alt="Computer"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Computer</h3>
+              <p>Technology</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article
+          class="gallery-item"
+          data-category="technology"
+          data-name="developer setup"
+        >
+          <div class="image-container">
+            <img
+              src="images/technology/developersetup.jpeg"
+              alt="Developer setup"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Developer Setup</h3>
+              <p>Technology</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article
+          class="gallery-item"
+          data-category="technology"
+          data-name="laptop"
+        >
+          <div class="image-container">
+            <img
+              src="images/technology/laptop.jpeg"
+              alt="Laptop"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Laptop</h3>
+              <p>Technology</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article
+          class="gallery-item"
+          data-category="technology"
+          data-name="robotics"
+        >
+          <div class="image-container">
+            <img
+              src="images/technology/robotics.jpeg"
+              alt="Robotics technology"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Robotics</h3>
+              <p>Technology</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <!-- TRAVEL -->
+
+        <article class="gallery-item" data-category="travel" data-name="beach">
+          <div class="image-container">
+            <img
+              src="images/travel/beach.jpeg"
+              alt="Beach travel"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Beach</h3>
+              <p>Travel</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-item" data-category="travel" data-name="city">
+          <div class="image-container">
+            <img
+              src="images/travel/city.jpeg"
+              alt="City travel"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>City</h3>
+              <p>Travel</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-item" data-category="travel" data-name="road">
+          <div class="image-container">
+            <img
+              src="images/travel/road.jpeg"
+              alt="Road travel"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Road</h3>
+              <p>Travel</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article class="gallery-item" data-category="travel" data-name="temple">
+          <div class="image-container">
+            <img
+              src="images/travel/temple.jpeg"
+              alt="Temple travel"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Temple</h3>
+              <p>Travel</p>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+
+        <article
+          class="gallery-item"
+          data-category="travel"
+          data-name="village"
+        >
+          <div class="image-container">
+            <img
+              src="images/travel/village.jpeg"
+              alt="Village travel"
+              loading="lazy"
+            />
+
+            <div class="image-overlay">
+              <span>View Image</span>
+            </div>
+          </div>
+
+          <div class="image-info">
+            <div>
+              <h3>Village</h3>
+            </div>
+
+            <span class="arrow">↗</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- No results -->
+
+      <div id="noResults" class="no-results">
+        <div class="no-results-icon">◌</div>
+
+        <h3>No images found</h3>
+
+        <p>Try another search term or category.</p>
+      </div>
+    </main>
+
+    <!-- ================= ABOUT SECTION ================= -->
+
+    <section class="about-section">
+      <div class="container about-content">
+        <div class="about-number">01</div>
+
+        <div>
+          <span class="section-label"> ABOUT THIS PROJECT </span>
+
+          <h2>Built with simple, powerful web technologies.</h2>
+
+          <p>
+            This responsive image gallery is built using HTML, CSS and
+            JavaScript. It demonstrates responsive layouts, interactive
+            filtering, search functionality, image previews, animations and
+            keyboard navigation.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= LIGHTBOX ================= -->
+
+    <div id="lightbox" class="lightbox">
+      <button id="closeBtn" class="close-btn" aria-label="Close image">
+        ×
+      </button>
+
+      <button
+        id="prevBtn"
+        class="lightbox-nav prev"
+        aria-label="Previous image"
+      >
+        ‹
+      </button>
+
+      <div class="lightbox-content">
+        <div class="lightbox-counter">
+          <span id="currentImage">1</span>
+          /
+          <span id="totalImages">20</span>
+        </div>
+
+        <img id="lightboxImage" src="" alt="" />
+
+        <div class="lightbox-info">
+          <div>
+            <h3 id="lightboxTitle">Image</h3>
+
+            <p id="lightboxCategory">Category</p>
+          </div>
+        </div>
+      </div>
+
+      <button id="nextBtn" class="lightbox-nav next" aria-label="Next image">
+        ›
+      </button>
+    </div>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-logo">VisualGallery</div>
+
+        <p>A responsive image gallery built with HTML, CSS & JavaScript.</p>
+
+        <span> © 2026 VisualGallery. All rights reserved. </span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
